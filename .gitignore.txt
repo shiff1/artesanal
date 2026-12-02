@@ -1,0 +1,4 @@
+bin/
+.senttings/
+.projecy
+.clarspath
